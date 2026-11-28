@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T16:25:35.065Z",
+ "updatedAt": "2026-11-28T22:36:15.577Z",
  "sample": false,
  "categories": [
   {
@@ -45,7 +45,7 @@
  "keywords": [
   {
    "word": "육아휴직",
-   "n": 135
+   "n": 137
   },
   {
    "word": "선정",
@@ -56,15 +56,15 @@
    "n": 103
   },
   {
-   "word": "안전",
-   "n": 64
-  },
-  {
    "word": "우수기업",
    "n": 63
   },
   {
    "word": "아이돌봄서비스",
+   "n": 62
+  },
+  {
+   "word": "안전",
    "n": 62
   },
   {
@@ -76,11 +76,11 @@
    "n": 56
   },
   {
-   "word": "장관상",
-   "n": 52
+   "word": "한국콜마",
+   "n": 53
   },
   {
-   "word": "한국콜마",
+   "word": "장관상",
    "n": 52
   },
   {
@@ -88,8 +88,8 @@
    "n": 48
   },
   {
-   "word": "기탁",
-   "n": 48
+   "word": "함께",
+   "n": 47
   },
   {
    "word": "개선",
@@ -119,7 +119,7 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcU43aVdFeUZpTmZ1emViQnRtbU80TGpkN290ZjlwdFVlTlJZeVpJWGtwMGdCNGtmcTlWWklDNTltc000enhxaU90d29hZ3ZZMmxDVkIzb0lJMnJ4UUVORU5KVFNpaVItYlZuSVFVUGY0dGZOWDFPcmcxUUNKT2xzSnNKLTQ?oc=5",
    "source": "서울신문",
    "pubDate": "2026-11-26T07:16:24.000Z",
-   "related": 53
+   "related": 54
   },
   {
    "id": "롯데웰푸드롯데건설수해입은거제장애아어린이집에의",
@@ -135,7 +135,7 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ndzloMU5id3FRNXYwN2lkYnNHRGw1Tlp3T0hwRF9ScldUTjJaYlBZbWRnUnlkOTNGSUQ2UlpvVjY0SzNaU3k5UDFYdFJzT3RwcmZhRWZnTlVIY0FCY3ZhMnZ1WWhBM1RLTFE?oc=5",
    "source": "청년일보",
    "pubDate": "2026-11-26T07:18:24.000Z",
-   "related": 37
+   "related": 38
   },
   {
    "id": "이상일용인시장유치원교육현안해결나선다교육청경찰",
@@ -175,19 +175,159 @@
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHVDFmTTE0U0dheDYxUU9UWXFpWEc5bzV0UkxpaHUwVzFYeV84R3N6WjdQQVEzOGV6MHRxbE9lZ2lqbGlTVkpUMWlDQUlqTVdU?oc=5",
    "source": "경남포스트",
    "pubDate": "2026-11-25T07:55:00.000Z",
-   "related": 22
+   "related": 21
   },
   {
-   "id": "세종경찰청어린이통학로안전강화집중단속교통시설개",
-   "title": "세종경찰청, 어린이 통학로 안전 강화…집중단속·교통시설 개선",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PcEcwRkNMcHFlZFo2WjhvaExNMTM3UUFWSE9haVd1SExlZEZ2aUdnRjNURWxZblNLSWFmbVBmb2U0ampvMG5BUzU0dzNxRFdvZjEza3J4T1dWUFJKdXdQVmx1N0k?oc=5",
-   "source": "매일일보",
-   "pubDate": "2026-11-25T23:40:17.000Z",
-   "related": 21
+   "id": "이상일용인특례시장공립사립유치원간담회개최",
+   "title": "이상일 용인특례시장, 공립·사립유치원 간담회 개최",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZS1c2U2EzVm5kYnItWWtVbjBZakNYOUFsaXVRR09NN3pJcGE4TFU3cUx3UnF4bmd5X2hWdElWdklWYWF2RkZLRnl5amtTZm5OM212RHpfSlVzR1RjMTNJRzRtVVd2blnSAWtBVV95cUxPUWpkSTFsUDZWTVcwVURXQ0FRalNxUjFxMHRpUjJNS3drU2hwM3RYQ3dLLUNmMVdoMDBySnc2bkJXSVpPLTVtaFlBZzl1VDVQOUJleWFVZ3drWUIyR3p2ckoxU0JOSG1Yek05NA?oc=5",
+   "source": "전국도민일보",
+   "pubDate": "2026-11-26T06:01:17.000Z",
+   "related": 20
   }
  ],
  "count": 1500,
  "items": [
+  {
+   "id": "한국콜마남성육아휴직18배급증퇴직률도대폭감소",
+   "title": "한국콜마, \"'남성 육아휴직 18배 급증'…퇴직률도 대폭 감소\"",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45S2ZTZFV3ZUlneVVWNHdIY2YzSzBaSkdQQkc5VXhabWFnUlRjTVNocF9UOWhkdjZkVWt3ZnVRcTU4Q0xuNGxNTDR2RUZKR1pYaHViejJwTnBTSk9jdVlDaXZfRUJwMFR3N1E?oc=5",
+   "source": "비즈월드",
+   "pubDate": "2026-11-28T22:22:00.000Z",
+   "cats": [
+    "work"
+   ],
+   "regions": [],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
+   "id": "대기업보다낫네축산기업선진육아도자녀교육도든든",
+   "title": "대기업보다 낫네…축산기업 선진 \"육아도 자녀 교육도 든든\"[유통家화만사성]",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nR091UVQxSmRUc055cXNjZ3pUZTRrQ29PQ1VVYk0tRXNzMjVXdmdlVmdsa1dXWkc2ZlJTOW80MUhzLWJWTHpHZ0pSeGdCQ2pqYU5XSGd6RFl3djlmN3VkNNIBeEFVX3lxTE9HT0xjZ0xKUDVfS19VMnVkVHhmV0RkclpTZFpNMXBxYnJIc2FBZnFrWDF0VlhZaVpRYzBSUDdtdC1aZXg1NDJoOGVxUm1OaFkzekFDY0MxMXpCMVFxVGFQNHhIUk9xa3pma3pGbkFaQUN1eUhOQ05MUw?oc=5",
+   "source": "뉴시스",
+   "pubDate": "2026-11-28T22:00:00.000Z",
+   "cats": [
+    "care"
+   ],
+   "regions": [],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
+   "id": "원주상상놀이터놀비숲우수어린이놀이시설선정",
+   "title": "원주 '상상놀이터 놀비숲', 우수어린이놀이시설 선정",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tcm1XZUc1S2hDNnhNVVZsUy1YY3FlTGZtTW82VHIwdzNVTUxFRTZIQ3RuV1JvQjBsUkZkSm5QUTRoTmxQVEtTWUNEWVhsZUFuc093QUstOFVNaTd1Uzd5RDFQTkRUaHVsZVZ0cVZRQVg?oc=5",
+   "source": "신아일보",
+   "pubDate": "2026-11-28T22:00:00.000Z",
+   "cats": [
+    "outing"
+   ],
+   "regions": [],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
+   "id": "양육자신감되찾았어요화성시아이돌봄센터첫사업보고",
+   "title": "“양육 자신감 되찾았어요”… 화성시아이돌봄센터, 첫 사업보고회 개최",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wWFJjRmhhaThuSVBHTGs4RTVNc2xCOFE3WXRiLW9fSVpkLThUdDFsYVlmVVJDeDBrdXVQM1JGeEZPQ0s2eEt1QVpZdkU4Y1hFWXJyd1hkZ0pfT0hGS3ZJNzV2TDVhM2Z3WDZicU9OMA?oc=5",
+   "source": "서프라이즈뉴스",
+   "pubDate": "2026-11-28T21:08:16.000Z",
+   "cats": [
+    "care"
+   ],
+   "regions": [
+    "경기"
+   ],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
+   "id": "말못하는두살아이들이드러낸보육안전망의허점",
+   "title": "말 못 하는 두 살 아이들이 드러낸 보육 안전망의 허점",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hYlFnaHF4WkFXUzVWV2dOcDFzdmJGbHA0dGozU2p2a3JaRmlJUVZzVURPOUxFbU5Ba3FlaXdqYWtnSXl2NnVNeHpXS1ZSaUVQdVdj?oc=5",
+   "source": "패트론타임스",
+   "pubDate": "2026-11-28T20:19:19.000Z",
+   "cats": [
+    "care",
+    "health"
+   ],
+   "regions": [],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
+   "id": "천안성성유치원별빛상상AI탐험성황리마무리",
+   "title": "천안성성유치원, '별빛상상AI탐험' 성황리 마무리",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPcXNPSW53MmJlanNOZlRQcUFTOVFiMXpKZHhVOERNdlVBTWpNT2ZSa3ZDLTU1MjIyTU8xcmt2NXd1TDR6Wk9neTZmaVQ2Rll4dkNMT0VRYUM1bXV3eWQ2NVpGSktLdjlXQmc?oc=5",
+   "source": "뉴스티앤티",
+   "pubDate": "2026-11-28T17:30:00.000Z",
+   "cats": [
+    "care"
+   ],
+   "regions": [
+    "충남"
+   ],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
+   "id": "함평군조부모돌봄수당30만원지급등아이돌봄지원보",
+   "title": "함평군, 조부모 돌봄수당 30만원 지급 등 아이돌봄 지원·보육 확대 강화",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yUEtXYXg1eGpZM1poQ0prWU9hcGtuMUJnbURDRVNoZC1zTXRKUGNMUDRnbFpwYUFaUmRyZFZOYVNSS0s3MDlzZGxDU2V6ekZVcElvOEJVMXY3NTk1Z0hxSFJKd05UTmRKUlR5M2RVTQ?oc=5",
+   "source": "진일보 | 전남일보",
+   "pubDate": "2026-11-28T15:00:00.000Z",
+   "cats": [
+    "policy",
+    "care"
+   ],
+   "regions": [],
+   "events": [],
+   "amounts": [
+    "30만 원"
+   ],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
+   "id": "100만원씩준다면서요경기도부모급여지원금지연충",
+   "title": "\"100만원씩 준다면서요\" 경기도, 부모급여 지원금 지연 충격 '이 동네' 전망 분석",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxRmQxMDljbUYyd180eTNzSWFPX3NyWTRlUDFnY0xkQ2dIdG1rVG1YSWFVVzBTMXpMb0JVOGIxOF9KOVAycWFWZEtKdzNQMVA1T0M4cVVYN2FuNDN2eVRGdWdpNlVfWDNfS2hhOQ?oc=5",
+   "source": "나남뉴스",
+   "pubDate": "2026-11-28T14:58:15.000Z",
+   "cats": [
+    "policy"
+   ],
+   "regions": [
+    "경기"
+   ],
+   "events": [],
+   "amounts": [
+    "100만 원"
+   ],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
   {
    "id": "아이돌봄서비스이용아동1만8200여명경북도돌봄",
    "title": "\"아이돌봄서비스 이용 아동 1만8,200여명\"…경북도, 돌봄 서비스 확대",
@@ -206,6 +346,22 @@
    "amounts": [],
    "via": "google",
    "addedAt": "2026-11-28T16:25:35.065Z"
+  },
+  {
+   "id": "유치원에서놀자담양공립병설유치원뉴스",
+   "title": "유치원에서 놀자! 담양 공립 병설유치원 > 뉴스",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53QVFJUkpWVW5pZVZmZUdjbE9nSGQxRTVwQkdWRFU4WHR3NXp0clZSQlhFVWhFV1JYUUNYak9fakFpVzEyd2hwRDlvQQ?oc=5",
+   "source": "더코리아",
+   "pubDate": "2026-11-28T13:23:06.000Z",
+   "cats": [
+    "care"
+   ],
+   "regions": [],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
   },
   {
    "id": "영동군드림스타트신나는과학안전체험DAY운영아이",
@@ -257,6 +413,23 @@
    "amounts": [],
    "via": "google",
    "addedAt": "2026-11-28T16:25:35.065Z"
+  },
+  {
+   "id": "출산육아휴직급여부정수급130명송치",
+   "title": "출산·육아휴직급여 부정수급 130명 송치",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tTDdKd3ZYZ09vd1BMOWpLVkg5NXdpdHpkeHpTTHpqOWxHc1FraVZqY29KdG5nWWY2WTZHZlctZmxYWFdiLVFFYm9DVkZ4UklQV1NKRDYtNTBwZnkxSW9LSVNObUw1QQ?oc=5",
+   "source": "KBS 뉴스",
+   "pubDate": "2026-11-28T12:24:00.000Z",
+   "cats": [
+    "policy",
+    "work"
+   ],
+   "regions": [],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
   },
   {
    "id": "계룡시어린이교통안전골든벨개최스쿨존사고예방함께",
@@ -479,6 +652,23 @@
    "amounts": [],
    "via": "google",
    "addedAt": "2026-11-28T16:25:35.065Z"
+  },
+  {
+   "id": "상모유치원3일간학급별승마체험활동성황리운영",
+   "title": "상모유치원, 3일간 학급별 ‘승마체험 활동’ 성황리 운영",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91ekFYUDYwcnd5RHRacmtRVHVhX0oyWXVIVFF3RWlNVzhleDZJOHJfUTRJR3RWMkFBaWNUVk15aTU2SHp3OVEyUW5wUFlGbi1mU1dZSDBwMFFqV0VWdk1wQV9heEJMVWs?oc=5",
+   "source": "영남경제",
+   "pubDate": "2026-11-28T08:15:30.000Z",
+   "cats": [
+    "care",
+    "outing"
+   ],
+   "regions": [],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
   },
   {
    "id": "육아휴직중에도승진심사우수기업124곳중중소기업",
@@ -956,6 +1146,22 @@
    "addedAt": "2026-11-28T07:37:34.160Z"
   },
   {
+   "id": "신생아비타민K미투여영아출혈및사망위험경고등학술",
+   "title": "신생아 비타민 K 미투여, 영아 출혈 및 사망 위험 경고등 : 학술",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xNlZ1eWhJOE1BYmFsZGllNzgtcC15SWF1c2U0M2VsckZCMHNHWXc4dG5ORVFra2hhNUFaVWh1SkN1cDRBOWhsT3B4aWlqNW4zeHU5LQ?oc=5",
+   "source": "의약일보",
+   "pubDate": "2026-11-28T03:30:20.000Z",
+   "cats": [
+    "etc"
+   ],
+   "regions": [],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
    "id": "임병택시흥시장발달지연영유아조기지원강화전문진단",
    "title": "임병택 시흥시장, 발달지연 영유아 조기 지원 강화…전문 진단평가 시범 운영",
    "desc": "",
@@ -1101,6 +1307,23 @@
    "amounts": [],
    "via": "google",
    "addedAt": "2026-11-28T07:37:34.160Z"
+  },
+  {
+   "id": "어린이집영아반확대시간제보육강화",
+   "title": "어린이집 영아반 확대·시간제보육 강화",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5aFp5a1RhY3FqTWNmcWU1N2RUWEdlR0xHTThFTmxJVTVmTmxwVVZBaGZGR0RDTU9JX0tvejdvcnZzaFBnTHIzREtScUl0MUxRbE9SQnNCLXpRbjMzRDA3WWgxNVE5YzQ4X3c?oc=5",
+   "source": "뉴스앤넷",
+   "pubDate": "2026-11-28T01:29:03.000Z",
+   "cats": [
+    "policy",
+    "care"
+   ],
+   "regions": [],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
   },
   {
    "id": "평택성동유치원다가치놀자RAS한바퀴다문화축제개",
@@ -1417,6 +1640,60 @@
    "addedAt": "2026-11-28T16:25:35.065Z"
   },
   {
+   "id": "광주서구에서통학차량을운영하는어린이집은어디인가",
+   "title": "광주 서구에서 통학차량을 운영하는 어린이집은 어디인가요?",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzZV9lY1ZTc280eWtLTGE1VDl3Y3ZKQ0NSMGxSVnhrVWVWUFRqR3MtTVFPSG9aS284TlZQTGstd2ctYmtQeGxMYmYwWElMUnpaWWNmdQ?oc=5",
+   "source": "베이비뉴스",
+   "pubDate": "2026-11-28T00:00:00.000Z",
+   "cats": [
+    "care"
+   ],
+   "regions": [
+    "광주"
+   ],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
+   "id": "부산부산진구어린이집유치원은몇곳인가요유형별로알",
+   "title": "부산 부산진구 어린이집·유치원은 몇 곳인가요? 유형별로 알려 주세요",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5iVHhJM2lMYzBUbHBkUVdHNFRMUkxPXzNaUFIyRkhEd2tHS3lwRzRZRXdxTkV6OVowVlhhSmpSRGRMNlMtdlhKR3BDckZ0cU96eUEwMw?oc=5",
+   "source": "베이비뉴스",
+   "pubDate": "2026-11-28T00:00:00.000Z",
+   "cats": [
+    "care"
+   ],
+   "regions": [
+    "부산"
+   ],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
+   "id": "경기파주시나눔농장아이와가면어떤가요",
+   "title": "경기 파주시 나눔농장(파주), 아이와 가면 어떤가요?",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xTUtlVjZfVXBReFpMSGNRX3hDMkxsRDVmZkhISmFPeGdhMnltaXlkSmlJckhSR01kWXNydHlGUlQ0dDA1UXJtdnV1Tk9pdk1xZ29R?oc=5",
+   "source": "베이비뉴스",
+   "pubDate": "2026-11-28T00:00:00.000Z",
+   "cats": [
+    "etc"
+   ],
+   "regions": [
+    "경기"
+   ],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
    "id": "안양청명어린이집에찾아온뽀로로인형극속에푹빠진아",
    "title": "안양청명어린이집에 찾아온 뽀로로 인형극속에 푹 빠진 아이들",
    "desc": "",
@@ -1495,6 +1772,23 @@
    "amounts": [],
    "via": "google",
    "addedAt": "2026-11-27T23:43:35.455Z"
+  },
+  {
+   "id": "통영시2026년아이돌봄지원사업성과보고회개최중",
+   "title": "통영시, 2026년 아이돌봄지원사업 성과보고회 개최:중수청일보",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTZW93czI0SnN2b3FKUUY0UlU5Z3VzM2liUjVEb2ZYS3BiX1VoRUxTV0VldjJ0OU10d3hDNl80OVZudEFBRFZSZW1xcjI3V2RzaV9TTG1ORF9ydmpaZVVUYlhZZ2TSAWRBVV95cUxQU2Vvd3MyNEpzdm9xSlFGNFJVOWd1czNpYlI1RG9mWEtwYl9VaEVMU1dFZXYydDlNdHd4QzZfNDlWbnRBQURWUmVtcXIyN1dkc2lfU0xtTkRfcnZqWmVVVGJYWWdk?oc=5",
+   "source": "중수청일보",
+   "pubDate": "2026-11-27T20:56:55.000Z",
+   "cats": [
+    "policy",
+    "care"
+   ],
+   "regions": [],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
   },
   {
    "id": "시세차익24억다좋은데어린이집이부족해요",
@@ -3305,6 +3599,22 @@
    "amounts": [],
    "via": "google",
    "addedAt": "2026-11-27T15:32:33.214Z"
+  },
+  {
+   "id": "영유아용화장품안전성보고556건식약처사용주의사",
+   "title": "영유아용 화장품 안전성 보고 556건… 식약처, 사용 주의사항 안내",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TaFE2Y0QzUzhmTlZ1dTVlQThBZFY1MUlFZjNXUnFwaWFBdTdIbkhvVUJXZzd0clZ4eXdMWm12Z2IwTHduR25NbE9OcVVReDl2X19HeDlBMWZUTjJiSUZ6MVdR?oc=5",
+   "source": "CNC NEWS",
+   "pubDate": "2026-11-27T07:08:35.000Z",
+   "cats": [
+    "health"
+   ],
+   "regions": [],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
   },
   {
    "id": "출생아늘자부모급여예산바닥전국45개지자체서지급",
@@ -8223,6 +8533,116 @@
    "addedAt": "2026-11-28T16:25:35.065Z"
   },
   {
+   "id": "대구북구어린이집유치원은몇곳인가요유형별로알려주",
+   "title": "대구 북구 어린이집·유치원은 몇 곳인가요? 유형별로 알려 주세요",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WaUc0NEFjRXBLeGdUeUNBRVVKTUJSN3BsYVBxRDdEZHFETk9TbEM5cWF3RGQ5NHMyU3RqQ19lbHV4eU1VQ0xfSzhTYmI1WFlzRDlYMw?oc=5",
+   "source": "베이비뉴스",
+   "pubDate": "2026-11-27T00:00:00.000Z",
+   "cats": [
+    "care"
+   ],
+   "regions": [
+    "대구"
+   ],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
+   "id": "제주제주시아르떼키즈파크제주아이와함께가볼만한가",
+   "title": "제주 제주시 아르떼 키즈파크 제주, 아이와 함께 가볼 만한가요?",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDeUhpTi1vdXI1WGNjeWtBRFBvc3I5LVU4eDgzS2JFLTB0YnR2RDZLN2duT2RQTlZfSzVCZlJfVHlxWmJReExNcE5iWi1oS2dyU2J3?oc=5",
+   "source": "베이비뉴스",
+   "pubDate": "2026-11-27T00:00:00.000Z",
+   "cats": [
+    "etc"
+   ],
+   "regions": [
+    "제주"
+   ],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
+   "id": "서울노원구키즈런스포츠파크노원점아이와함께가볼만",
+   "title": "서울 노원구 키즈런스포츠파크 노원점, 아이와 함께 가볼 만한가요?",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TbkNJT010NkQ0N19Pel9nY3JaTktyWnBzQkdYekhfdzFLcXg1dGpHa29jQWFuLUFuc1FlY2hVWlR6R090clF6NjNuV2JtWVQxa1NR?oc=5",
+   "source": "베이비뉴스",
+   "pubDate": "2026-11-27T00:00:00.000Z",
+   "cats": [
+    "etc"
+   ],
+   "regions": [
+    "서울"
+   ],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
+   "id": "경북포항시청하체리힐체리농장아이와함께가볼만한가",
+   "title": "경북 포항시 청하체리힐 체리농장, 아이와 함께 가볼 만한가요?",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yVXd3YzFYQXAtc3VQRXVMYlYzNGdkTk1LZm9yaFhPbmUwVTJUSTZKaWZob1pXbE9HZzFDaVBQcVFWcHo4M0x0QTlCbjM5U3VoVHJZ?oc=5",
+   "source": "베이비뉴스",
+   "pubDate": "2026-11-27T00:00:00.000Z",
+   "cats": [
+    "etc"
+   ],
+   "regions": [
+    "경북"
+   ],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
+   "id": "전남여수시여수안전체험교육장아이와함께가볼만한가",
+   "title": "전남 여수시 여수안전체험교육장, 아이와 함께 가볼 만한가요?",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mb2w3ZThkVGR2OThVanAycm5MdllaTkN4VG5DODFPc3JQcl9oWDljUmVzUzRTQ2RkUndESVN3eUdNX1ZYR1lvSGM4RkhtcW56enpr?oc=5",
+   "source": "베이비뉴스",
+   "pubDate": "2026-11-27T00:00:00.000Z",
+   "cats": [
+    "care",
+    "health",
+    "outing"
+   ],
+   "regions": [
+    "전남"
+   ],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
+   "id": "제주서귀포시꽃귤농장아이와가면어떤가요",
+   "title": "제주 서귀포시 꽃귤농장, 아이와 가면 어떤가요?",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PaVR4MExnQ2lKejBQS3BPcVZjVnNNVUNrSkNydEU0YUFGVlZsYmdxVE1JdjRMNFB2V1ZHeU1FM3g4WGQxMWhUQWVlWUZqZ0xCZU5z?oc=5",
+   "source": "베이비뉴스",
+   "pubDate": "2026-11-27T00:00:00.000Z",
+   "cats": [
+    "etc"
+   ],
+   "regions": [
+    "제주"
+   ],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
    "id": "식약처어린이집급식시설위생점검7곳적발조리식품1",
    "title": "식약처, 어린이집 급식시설 위생점검... 7곳 적발, 조리식품 1건 대장균 초과",
    "desc": "",
@@ -8453,6 +8873,22 @@
    "amounts": [],
    "via": "google",
    "addedAt": "2026-11-27T05:19:26.249Z"
+  },
+  {
+   "id": "육아휴직을하다",
+   "title": "육아휴직을 하다.",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPVW1xQVZOUG9paDJCY0trQWVXd2pvWGQ1VWxpdDk0endwQUdpYVNSUmx3SVExZU9pMWc4MWlrbDZncTVMN1ZYWXl5MA?oc=5",
+   "source": "브런치",
+   "pubDate": "2026-11-26T23:13:58.000Z",
+   "cats": [
+    "work"
+   ],
+   "regions": [],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
   },
   {
    "id": "해외직구겨울용품안전관리비상어린이모자전기요등3",
@@ -11552,6 +11988,22 @@
    "addedAt": "2026-11-26T14:23:08.677Z"
   },
   {
+   "id": "넥슨재단개원10주년넥슨어린이재활병원에운영기금",
+   "title": "넥슨재단, '개원 10주년' 넥슨어린이재활병원에 운영기금 전달",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0anROaXN0SDRhMDJYMGpKNy05Y3IwS1Q0cVV6bVRCUDl5aVpmb0psSGtIX1g4OVRLX0Q0b1ozWHhmbDBoalRaWk9LZlJhZ2JLOEZETF9DSmJ0S1d1QjBtU9IBYEFVX3lxTFA0anROaXN0SDRhMDJYMGpKNy05Y3IwS1Q0cVV6bVRCUDl5aVpmb0psSGtIX1g4OVRLX0Q0b1ozWHhmbDBoalRaWk9LZlJhZ2JLOEZETF9DSmJ0S1d1QjBtUw?oc=5",
+   "source": "연합뉴스",
+   "pubDate": "2026-11-26T06:49:58.000Z",
+   "cats": [
+    "health"
+   ],
+   "regions": [],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
    "id": "용인시아이키우기좋은도시만들기함께고민",
    "title": "용인시 “아이 키우기 좋은 도시 만들기 함께 고민”",
    "desc": "",
@@ -13766,6 +14218,22 @@
    "addedAt": "2026-11-26T04:21:02.299Z"
   },
   {
+   "id": "교육감협의회국회에남은나흘아이들의교육재정을지켜",
+   "title": "교육감협의회 “국회에 남은 나흘, 아이들의 교육재정을 지켜주십시오”",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBNmlmaGhvaTEzbFF1Ml80TGRsMm83NWtfRVptRVVEYnYxNGhpRzRLOEFrZndrb3RLeEtsZFdZYVB4MWNhLW1VTWU3eDhlOTZTRE84bzUtd1QyM0RiWVplVFdR?oc=5",
+   "source": "세종타임즈",
+   "pubDate": "2026-11-26T02:49:31.000Z",
+   "cats": [
+    "care"
+   ],
+   "regions": [],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
    "id": "경기도의회금종례의원영아보육공백우려전용어린이집",
    "title": "경기도의회 금종례 의원, 영아 보육 공백 우려…전용 어린이집 지원 강조",
    "desc": "",
@@ -14671,6 +15139,22 @@
    "amounts": [],
    "via": "google",
    "addedAt": "2026-11-26T14:23:08.677Z"
+  },
+  {
+   "id": "아이마켓코리아중견기업텍사스진출지원",
+   "title": "아이마켓코리아, 韓 중견기업 美 텍사스 진출 지원",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0TndGQjNIUFFLdHBVYng5WExkNEdZSDdzYnZMVFE5Tzg0OTB2ZGtySU5PSWQzaTQxS3JmYUR3cXJjZXdhVzUxQzFsMHc5WGViYjRvYi13?oc=5",
+   "source": "헤럴드경제",
+   "pubDate": "2026-11-26T01:45:51.000Z",
+   "cats": [
+    "policy"
+   ],
+   "regions": [],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
   },
   {
    "id": "이천시육아종합지원센터발달지연영유아맞춤형예술놀",
@@ -16578,6 +17062,79 @@
    "amounts": [],
    "via": "google",
    "addedAt": "2026-11-26T23:15:33.274Z"
+  },
+  {
+   "id": "강원정선군정선양떼목장아이와가면어떤가요",
+   "title": "강원 정선군 정선 양떼목장, 아이와 가면 어떤가요?",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCajN6c0hvb01KWm5lNElzd29UbDFNVFd0V0hwSjA3RC1kb1dCc3cwR25WaTJYV1NpLU5Tam5pU190ZWJEY0JmQjV6OExGV04zMG5z?oc=5",
+   "source": "베이비뉴스",
+   "pubDate": "2026-11-26T00:00:00.000Z",
+   "cats": [
+    "etc"
+   ],
+   "regions": [
+    "강원"
+   ],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
+   "id": "경기광주시어린이집유치원은몇곳인가요유형별로알려",
+   "title": "경기 광주시 어린이집·유치원은 몇 곳인가요? 유형별로 알려 주세요",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ibnZ1UGxkbUFfeWlwQkNLNy1qVzFBTGlvc013MHhTZ19FcDZjVTdLRHlzTGNfQy1acWN0Z2hhSElWRmhaMmdicTJZOTJIU003UkV1bQ?oc=5",
+   "source": "베이비뉴스",
+   "pubDate": "2026-11-26T00:00:00.000Z",
+   "cats": [
+    "care"
+   ],
+   "regions": [
+    "경기",
+    "광주"
+   ],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
+   "id": "서울서초구한생연휴먼탐구과학관아이랑나들이가기좋",
+   "title": "서울 서초구 한생연 휴먼탐구과학관, 아이랑 나들이 가기 좋은가요?",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JSmFVMDJTZkI1aVA5OTlyMXRPQkpCTXpKRGVrN0R2WEprSnhqcW5rQ1ZWMW5Ma2tYLW5mbWZ1eDl4S1VKaUI2NXp3Q2ZoZlBWZmZF?oc=5",
+   "source": "베이비뉴스",
+   "pubDate": "2026-11-26T00:00:00.000Z",
+   "cats": [
+    "etc"
+   ],
+   "regions": [
+    "서울"
+   ],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
+  },
+  {
+   "id": "강원태백시몽토랑산양목장아이와가면어떤가요",
+   "title": "강원 태백시 몽토랑 산양목장, 아이와 가면 어떤가요?",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yZV9MYjkybjFkS2NtbnNNTGZLQlFYeGtjbzNXNzFfREdvVUxfdVFKZDZjRUhHMFZnZElSWi1XVy1jQ3VsYTR0LWVsbjFNLXFvNkFN?oc=5",
+   "source": "베이비뉴스",
+   "pubDate": "2026-11-26T00:00:00.000Z",
+   "cats": [
+    "etc"
+   ],
+   "regions": [
+    "강원"
+   ],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-11-28T22:36:15.577Z"
   },
   {
    "id": "한국콜마남성육아휴직자18배이상으로늘어일생활균",
@@ -25268,557 +25825,6 @@
    "amounts": [],
    "via": "google",
    "addedAt": "2026-11-24T18:50:26.591Z"
-  },
-  {
-   "id": "여직원화장실불법촬영혐의어린이집대표2심서집행유",
-   "title": "여직원 화장실 불법촬영 혐의 어린이집 대표, 2심서 집행유예",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82aHl5T3ZNWUdrbmFCd2c3M3c0V0FBOUJOaXhNZ3k0NjBubHh6c1hxMTVOX2d0VWpzVzZiQUR4TnBNNzVEMTdMWllzd0JIRTRaLTNYV0E0OUsyM0FWekp6LUpWX0luSXlWMlh3Sw?oc=5",
-   "source": "콜뉴스24",
-   "pubDate": "2026-11-24T07:06:29.000Z",
-   "cats": [
-    "care"
-   ],
-   "regions": [],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T18:50:26.591Z"
-  },
-  {
-   "id": "아이들마음모아70만원대자연어린이집용암2동저소",
-   "title": "“아이들 마음 모아 70만원”…대자연어린이집, 용암2동 저소득가구에 기부",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rZlpSeTYtSk1tbDNTYy13cGZjZmdYMW5jNHBQS1ViR19wSFJaaFJ5blBMbC15QzZBTDJhbm9NZ2F3QXdEeTZZU3VjaFdEblRVRFRjYjlYdGFSSGg3aFY3eDgtY19MbEFmYmZz?oc=5",
-   "source": "청주일보",
-   "pubDate": "2026-11-24T07:06:07.000Z",
-   "cats": [
-    "care"
-   ],
-   "regions": [],
-   "events": [],
-   "amounts": [
-    "70만 원"
-   ],
-   "via": "google",
-   "addedAt": "2026-11-24T18:50:26.591Z"
-  },
-  {
-   "id": "어린이집여자화장실불법촬영한대표항소심서감형징역",
-   "title": "어린이집 여자화장실 불법촬영한 대표, 항소심서 감형…징역 2년·집행유예 4년",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HTUoyYnRYeHgtOXllOEpCOU1nWlJra01Vc2FwbUI4ZGNLWXlvZDQ1MF9PdmthWGpqZXM2cWxKaXZNSWJIRERvWHBEUkxvSlhTY2pTcW1wSk1yWjZleGJBWTB6dGzSAWhBVV95cUxOcDRzWkswaDNqZkdVTk0zZGVfWGlYVnhKeVplR3QyYzhzN01XUVFIR1R2OUlyZm5QY0tIS19JdmtpQWNWekhZeG9uVGpVSnB3eUY2SGFpVkJwNDlCRS0yYmIzeEUtU1BSMg?oc=5",
-   "source": "경인방송 뉴스",
-   "pubDate": "2026-11-24T07:04:08.000Z",
-   "cats": [
-    "care"
-   ],
-   "regions": [],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T18:50:26.591Z"
-  },
-  {
-   "id": "금가현수원시의원영통어린이병원입주조건완화소화초",
-   "title": "금가현 수원시의원, 영통 어린이병원 입주조건 완화·소화초 통학로 안전대책 촉구",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oM1hkTTRuTGpyQjZaYWZ4NGtkX3R3bXlyZ0thaTA3elVFNnJaVVJHUlZXV2dGMlVqdzN1dnMyQzVhemlONHE4SDU2NVZSc3Vad0VJWTU1Si01bllnUVZpeGFfSy1NMVV3N2Yzc1YtWQ?oc=5",
-   "source": "월드장애인사랑뉴스",
-   "pubDate": "2026-11-24T07:02:53.000Z",
-   "cats": [
-    "health"
-   ],
-   "regions": [
-    "경기"
-   ],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T18:50:26.591Z"
-  },
-  {
-   "id": "안동시고향사랑기금첫사업아이들의미래택했다사립유",
-   "title": "안동시 고향사랑기금 첫 사업, '아이들의 미래' 택했다...사립유치원 식판세척사업 선정",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KNG9oX0puamlSNmU0ZW5LYTVlQ0NGdzZWak4wNlhob1NfU0xLWUNWY1NSc3VYUUEzRlhNTTR0NmVaMDNvdUM5VFktcS1TVmU5eXVfYXd3UVZhSU0yaXhzTHJMTEIzRm4tWWc?oc=5",
-   "source": "안동인터넷뉴스",
-   "pubDate": "2026-11-24T07:02:42.000Z",
-   "cats": [
-    "care"
-   ],
-   "regions": [],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T18:50:26.591Z"
-  },
-  {
-   "id": "함평경찰서어린이교통안전캠페인안전한등굣길조성",
-   "title": "함평경찰서, 어린이 교통안전 캠페인…안전한 등굣길 조성",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuOExEQnlWcG8zYjlYeEdwdG1NalYzUENFc21pWmVCVWdkS0tYNDd6MVM5T3J4ZVVqU3F5a2tpbXlDbVJ5eW1SeGw5bnFNUVJsMkpCdmlDeEJWYWZ5UUpQckU2Z0Q0eE1rc1RLODhLOVM?oc=5",
-   "source": "신아일보",
-   "pubDate": "2026-11-24T06:56:13.000Z",
-   "cats": [
-    "health"
-   ],
-   "regions": [],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T18:50:26.591Z"
-  },
-  {
-   "id": "순수백과제로치약등생활용품체험할임산부육아가정숏",
-   "title": "순수백과, 제로치약 등 생활용품 체험할 임산부·육아가정·숏폼크리에이터 서포터즈 1기' 모집",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zTWFTOUJja3lKZFBFVldKcE5KWWN5V1BtSmRtRkN1YjI1N3Jmc2N2NXVHM21YcG94bTZwaWR1Wnk0S1g3Zm5pczRPLVNKb2VnNVZkUXVtQVUyNkdOdGtFX3Zzb2xLTW1iSEQ5UQ?oc=5",
-   "source": "베이비뉴스",
-   "pubDate": "2026-11-24T06:56:00.000Z",
-   "cats": [
-    "outing"
-   ],
-   "regions": [],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T18:50:26.591Z"
-  },
-  {
-   "id": "경기도아동안전지킴이예산대폭감액에우려제기",
-   "title": "경기도 아동안전지킴이 예산 대폭 감액에 우려 제기",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VTXhPWlMyM0VQUGtWYVNuNnJMc2o3MzljbXpKelZQRGQ0V1VzRDRyLWtFdWYxQjFzTVdTYVQzYXhKWUV0Z0Z6OU1tVkFkZlk0a1dMemFIQkFhZ3lFWVdXWVZ2aE80LXZ6aW5kN3RxZkZGdw?oc=5",
-   "source": "웹이코노미",
-   "pubDate": "2026-11-24T06:55:54.000Z",
-   "cats": [
-    "policy",
-    "health"
-   ],
-   "regions": [
-    "경기"
-   ],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T18:50:26.591Z"
-  },
-  {
-   "id": "전남광주사립유치원대여금체납전국2위체납유치원5",
-   "title": "전남광주 사립유치원 대여금 체납 '전국 2위'…체납 유치원 5곳중 2곳은 비리 혐의도",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ldkhYVWQ4UXYtVEdueXpuMUlQR25zNEhhR19KYXI1WnVoSGFPbTlybW9jckFJOHRzSmFCNFBGSWRyMjRFeWlQemN0MG1ybzhtZ2Y0V3lhdUFWZnEzSGx3YTVZOGMteHB2dVFB?oc=5",
-   "source": "프레시안",
-   "pubDate": "2026-11-24T06:55:15.000Z",
-   "cats": [
-    "care"
-   ],
-   "regions": [
-    "광주",
-    "전남"
-   ],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T18:50:26.591Z"
-  },
-  {
-   "id": "한국어린이집총연합회유보통합연령별기관분리반대0",
-   "title": "한국어린이집총연합회, 유보통합 ‘연령별 기관 분리’ 반대…“0~5세 통합 원칙 지켜야”",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sNm9OLV94bGtHMUM3WkY2LTFpZkJid2ZacjN4endTaTVJRGNQTlROVkFuTk9Qb0pKVGtKUjF4Y1I2TmtuOXg4OEdHYnNtcE5ZNHpDOWR0RzFYdG5WQ3NLc2x4UzNkUkNNVTFz?oc=5",
-   "source": "뉴스인",
-   "pubDate": "2026-11-24T06:52:04.000Z",
-   "cats": [
-    "care"
-   ],
-   "regions": [],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T06:56:29.000Z"
-  },
-  {
-   "id": "해진공울산장생포초에어린이안전통학로안전바다로완",
-   "title": "해진공, 울산 장생포초에 어린이 안전 통학로 ‘안전바다로’ 완공",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPVW1IdTBrSnNCaTc4cWd0dlNaTjFUZ0d1NnczaUVmaWh3XzBVcG1JclZHWFZYRG9zS0NvV2VKTFdtWjF5dFZjd19FNEd5Qk56LVZrenptY285VmhxS0RsVXM5MDdUemdmSEhtUnhFSy1qYzRwTWZ0VHhZY2YxNnM4ekZ1Wk9FcjJ2Z2RScXhJb0F0dkdIUW95NlEySXdIVTBGeGQtMlFLLW1xU0JVRTBsd0dvVDR5dVc0a3A0WVVkd0habVd4YU5aY1dxSFdNVlZKZktRMEtKeUxIMUtuU0ZWMWxtWnliZnZ1QXN0b3ItOHB1Z3JmekgxQUJzM3A5UXV5cy11OENGRDN0ZGthMWNFNnlfVkVLalVa?oc=5",
-   "source": "데일리안",
-   "pubDate": "2026-11-24T06:51:00.000Z",
-   "cats": [
-    "health"
-   ],
-   "regions": [
-    "울산"
-   ],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T06:56:29.000Z"
-  },
-  {
-   "id": "이동엽수원시의원수영장안전요원배치근무실태점검촉",
-   "title": "이동엽 수원시의원, 수영장 안전요원 배치·근무 실태 점검 촉구…어린이·청소년 안전관리 강화 요구",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xcVBaWlN2Q1lhdjZXQ0JvMmJZWnAtVE1xR0FzVExvVHhlU2RrelczMWNVX3lEMmpIQjRHX21BM0swVGxpdDF0RGVIS3ItcFBoMGpzMlp6YVBqemhkX0RBNkpyTndWcUNYTzhfX0V0OA?oc=5",
-   "source": "월드장애인사랑뉴스",
-   "pubDate": "2026-11-24T06:50:54.000Z",
-   "cats": [
-    "health"
-   ],
-   "regions": [
-    "경기"
-   ],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T18:50:26.591Z"
-  },
-  {
-   "id": "평택시공공형어린이집연합회생태환경작품전시회열어",
-   "title": "평택시 공공형어린이집연합회, 생태·환경 작품 전시회 열어",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tQWE1M3ZJNWQ0aGdSYkl1TUJrSGJadnRTTWRsV1pvaXE1dVlZbWZJbWhnNmE0UlNnc01XYjd0Y0JkLVZsczNTYmZfZzJpZ25VZko4N2JTRE94ZjNPUHY5dVQ3MmJLcVFLWFE?oc=5",
-   "source": "경기도민일보 미디어",
-   "pubDate": "2026-11-24T06:50:26.000Z",
-   "cats": [
-    "care",
-    "outing"
-   ],
-   "regions": [],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T18:50:26.591Z"
-  },
-  {
-   "id": "유치원에웬할머니우리제법잘어울려요",
-   "title": "유치원에 웬 할머니?…\"우리 제법 잘 어울려요\"",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ES3hrRkR6WGJiQ2NBdnVWUm5fNnQwUzNjSElVa2hzMEZNWVhBYW1TbDBKQnZIUURydURSNXhhSjh1bTNDb3FwYlM1ZnY0a2hUTjUzX3pzUzRXcU9JdkRjSC1FMlE5TTBFcWYtRzBFU1U?oc=5",
-   "source": "아시아경제",
-   "pubDate": "2026-11-24T06:50:07.000Z",
-   "cats": [
-    "care"
-   ],
-   "regions": [],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T06:56:29.000Z"
-  },
-  {
-   "id": "함양교육지원청어린이통학버스안전교육",
-   "title": "함양교육지원청, 어린이 통학버스 안전교육",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zU19KeHFlMUhoZ2hWY05pR0NEQk1PbFYyQW8xZmtmX0t6SVpwTndhOFliQ1lsXzAwMlUxRzZsRkViX2Q4dWNReVVVQjViRzZqRkxwNjRRT3U?oc=5",
-   "source": "주간함양",
-   "pubDate": "2026-11-24T06:49:21.000Z",
-   "cats": [
-    "policy",
-    "care",
-    "health"
-   ],
-   "regions": [],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-26T23:15:33.274Z"
-  },
-  {
-   "id": "장흥사유치원아주동에백미3kg50포대기탁",
-   "title": "장흥사유치원, 아주동에 백미 3kg 50포대 기탁",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95LTNUMTdXWTZLVGt6R2tvdE5JakFTT2NuV3k1cWRYZVdRcmMxaDZXZjk4YkxLc2J1M2RIYVpxaFZBTVBBanNLMXNWVkdsOC1oQ01GTjNzYzk2M0FIM05BUVZ30gFmQVVfeXFMT1N0ekdCcFd6eUM5bkhOSVNacU9IdWF2RXJiRGQtLW92RE9qNm5VRldxM1BhR2NQS3NOTlA1WmVSdFlWb1dIMWtLQ2x6bm1UZ09XdW9mLU90WVhVZm5WcDRxMXc2aWJB?oc=5",
-   "source": "거제인터넷신문",
-   "pubDate": "2026-11-24T06:46:46.000Z",
-   "cats": [
-    "care"
-   ],
-   "regions": [],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-25T03:01:01.752Z"
-  },
-  {
-   "id": "육아휴직등모성보호비용87노사부담경총보험료인상",
-   "title": "육아휴직 등 모성보호 비용 87% 노사 부담…경총 “보험료 인상보다 국고 지원 먼저”",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rX0dsTjRWSnkyTzZaMG1xR01PU2czbmlmbDRxUm82bXNhdFhZaDhoSXpHdkUwbFA4cVpHVkEwY1BvLVVjUU9KUU0yaE9HdGVYLTRRQXktSHZDVndKY0lPWGR3NFpPTDNIMHhWcHVmWnVlRnZsX25mVmVqaw?oc=5",
-   "source": "서울신문",
-   "pubDate": "2026-11-24T06:46:33.000Z",
-   "cats": [
-    "policy",
-    "work"
-   ],
-   "regions": [],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T18:50:26.591Z"
-  },
-  {
-   "id": "다자녀가구대구앞산터널통행료최대30감면",
-   "title": "다자녀 가구 `대구 앞산터널 통행료` 최대 30% 감면",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9naXBhM1plSXNRUnhmOHRNNllkT003U0M5SHRWOUFoaF9tSnczb09aWE9Ud0lTS0xQb2lkdlpuclkzQ3pMMFhQQUtmU01DY25ib0wwTkFZa1JEQWVUVTk1eU53?oc=5",
-   "source": "매일신문",
-   "pubDate": "2026-11-24T06:46:33.000Z",
-   "cats": [
-    "policy"
-   ],
-   "regions": [
-    "대구"
-   ],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-26T04:21:02.299Z"
-  },
-  {
-   "id": "우리동네안전은우리가의정부소방서어린이와함께불조",
-   "title": "“우리 동네 안전은 우리가!” 의정부소방서, 어린이와 함께 불조심 캠페인",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNX2g0VnQyUXVvbDRUdks4VGpla1NLampBM08zRGw0T0dwZFNBZ2Y0bTFtNHJwOEUzSnltQVhHODVhMXc1ZUphTTlqWVVUYlZ0bzZCZnlIbXZBekstUzc1MWVoRFF2VW9hNFY4?oc=5",
-   "source": "소방신문",
-   "pubDate": "2026-11-24T06:44:20.000Z",
-   "cats": [
-    "health"
-   ],
-   "regions": [],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T06:56:29.000Z"
-  },
-  {
-   "id": "군산시어린이보호구역교통안전강화우회전일시정지정",
-   "title": "군산시, 어린이보호구역 교통안전 강화…우회전 일시정지 정착 추진",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBITWZtNWNnMkQxQ0UyTnA5dmtaaDM1djFjNGtJSnFGN0RLSzlNRTFZMVJBbnduOTlxdlJ6TkYybzRzUnhjZmQ5Qmo4anloVnlnb2pPS2ZFNzVxY1NING4wYkJ0TQ?oc=5",
-   "source": "더펜뉴스",
-   "pubDate": "2026-11-24T06:43:43.000Z",
-   "cats": [
-    "health"
-   ],
-   "regions": [],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T06:56:29.000Z"
-  },
-  {
-   "id": "광주유치원원아10명중8명사립다녀사립의존도낮춰",
-   "title": "광주 유치원 원아 10명 중 8명 사립 다녀…\"사립의존도 낮춰야\"",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9td1JtZHBiQjVFZUkyT3ctaXZVUkN6NnZpMW93dEJyUS1qdGU0Z3dCX0Z1RUxWNkhVQnIzbEdNV2tIbWFBSnpKemp4c1JMMG5iZkljYkQzdmFGZXfSAWBBVV95cUxQaWxBNnM2Mm0xc05DZTJ2bWtSY21SLVJTd1ZGY000THRWbXdhQkJyVXVMalpJeWFMOW05VnN5bWxKU3pmX19ZODlMWVE3MjN2S09USjBubm5sQ19RWG0yLTk?oc=5",
-   "source": "연합뉴스",
-   "pubDate": "2026-11-24T06:43:24.000Z",
-   "cats": [
-    "care"
-   ],
-   "regions": [
-    "광주"
-   ],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T06:56:29.000Z"
-  },
-  {
-   "id": "세종시사회서비스원국공립반곡하나어린이집찾아가는",
-   "title": "세종시사회서비스원 국공립 반곡하나어린이집, ‘찾아가는 무료 치과검진’으로 영유아 구강건강 지킨다",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UeFhEbWpCQk44eUlIOWdhMjZwZ0RvMGZCODNJSHBmRmVpVkgtWG93bTJjbXhqeG5WR3ZJVEZ6UUpXUFFqc2RTMkR6eldtOE1rZUxsdExVUnJLdzFOalBFMFVYLVlJeVBWc0xPem50TU8?oc=5",
-   "source": "모빅경제",
-   "pubDate": "2026-11-24T06:40:32.000Z",
-   "cats": [
-    "care",
-    "health"
-   ],
-   "regions": [
-    "세종"
-   ],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T06:56:29.000Z"
-  },
-  {
-   "id": "전교조대전지부채용비위유치원원감중징계촉구",
-   "title": "전교조 대전지부, ‘채용 비위’ 유치원 원감 중징계 촉구",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BV3doSk50MC1pckQwSDF2TWRiZ0tBTDAyWWlDU3lUOFNRRnl3d3N1SkMycHA2bkd1ZjU0eTJIM3JpTFFoSDhLbXl3MTBFdXA5ellPM2FxRHhkdm42UGUyeGhZVUR2Wk1yb3FjT0pJUXEtbjQ?oc=5",
-   "source": "충남일보",
-   "pubDate": "2026-11-24T06:38:59.000Z",
-   "cats": [
-    "care"
-   ],
-   "regions": [
-    "대전"
-   ],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T06:56:29.000Z"
-  },
-  {
-   "id": "대구침산유치원24일IB월드스쿨인증선포식열어유",
-   "title": "대구침산유치원, 24일 ‘IB 월드스쿨 인증 선포식’ 열어…유아 주도 탐구교육 본격화",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BZzQ4dWJLLUMxNC1WS3RTR1hHS0VUd3ZkdFB4T0x5eUdoYTJhcjc0ek5WVXNQa2hUNU40WEVmT281OUc4ZC1ncXF1aTd3RXlwczZEQTM3OUttZlljQUNEZjZ1UjB0bEl3?oc=5",
-   "source": "더쎈뉴스",
-   "pubDate": "2026-11-24T06:34:59.000Z",
-   "cats": [
-    "care"
-   ],
-   "regions": [
-    "대구"
-   ],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T06:56:29.000Z"
-  },
-  {
-   "id": "인제소방서원통초병설유치원원아대상견학체험교육",
-   "title": "인제소방서, 원통초병설유치원 원아 대상 견학ㆍ체험교육",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9GN2FqaHpPUzk5YnowU3VpRWswV204NVg5Q0xTcnA3TUhTOVFVMzIweGxNNlpKQWpzcXJxX0VnNnFRN0FWdUE?oc=5",
-   "source": "소방방재신문",
-   "pubDate": "2026-11-24T06:33:00.000Z",
-   "cats": [
-    "care",
-    "outing"
-   ],
-   "regions": [],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T18:50:26.591Z"
-  },
-  {
-   "id": "광주시초월힐스1어린이집벼룩시장수익금기탁",
-   "title": "광주시, 초월힐스1어린이집… 벼룩시장 수익금 기탁",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKNVlKRmlxanBfdVhONG1XQTZybm1Xd2RVaVlQZzR3ZHNNSUw2aEFOeWZEOWtMb2VxVHF0a2t6TWd4OUk2QXNzSDg1Sjc4UVNMaHJINk1yTmx5WFlXb0pKenJMcXYwZVQyRDhyR05B?oc=5",
-   "source": "국제뉴스",
-   "pubDate": "2026-11-24T06:31:40.000Z",
-   "cats": [
-    "care"
-   ],
-   "regions": [
-    "광주"
-   ],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T06:56:29.000Z"
-  },
-  {
-   "id": "평창유아체험학습장유아대상AI활용수업",
-   "title": "평창유아체험학습장, 유아 대상 AI 활용 수업",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UckJZSnBNd1BqNkxQLWNnNTJZTnZhWU5PMXg4RjNxS3lOUkZNNWhScXFPRzRpUFBmVXUzS0hoZ3NYNHcxOVk3XzlaX1E5M3dLcE5BaHdQSmU2N2pBQVZmRkRaWTRYY1RGOW94d3g3b21NcVHSAXZBVV95cUxOSnZ1eGtiUWRPdXRYRzBFSnMxXzNiem5PRmJoWWtncnAxVUk4MWpTVW1ScUtnV3pudU1vSXBuaUNDUFlfdm9ac2gxelNmTUt0LVZqS0ZFRDdsYWQwMDhRZnpzODV4Rm05NXlSN1BtZklXNExNbUxn?oc=5",
-   "source": "LG헬로비전",
-   "pubDate": "2026-11-24T06:31:11.000Z",
-   "cats": [
-    "outing"
-   ],
-   "regions": [],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T06:56:29.000Z"
-  },
-  {
-   "id": "춘천시육아종합지원센터지역아동센터강원지원단업무",
-   "title": "춘천시육아종합지원센터-지역아동센터 강원지원단 업무협약 체결",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pejU2NlNFYm1pM2xwZWpIZ3doZkF2RjFGTFJCaHU4VERPYXhudUo0UFJMMm1Nbjd2MlVRa3Ryb0c0dWt1Y3RydFBqeGtOMExsRmQzVFBDUHlEY0ZyU1AwMDczcnRfd2M?oc=5",
-   "source": "강원도민일보",
-   "pubDate": "2026-11-24T06:30:00.000Z",
-   "cats": [
-    "policy"
-   ],
-   "regions": [
-    "강원"
-   ],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-25T03:01:01.752Z"
-  },
-  {
-   "id": "직원12명불법촬영한어린이집운전기사2심서감형사",
-   "title": "직원 12명 불법촬영한 어린이집 운전기사 2심서 감형 : 사회",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oTW1EQmZSSTlyTVRrYWx2alI5cEVXQ2JwSDdXM1F4VGJFLWlrLVM5MnRHemdTRmVRcWZHdFdiMWxmdHlEN3VKSmRJQQ?oc=5",
-   "source": "재경일보",
-   "pubDate": "2026-11-24T06:29:57.000Z",
-   "cats": [
-    "care"
-   ],
-   "regions": [],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T06:56:29.000Z"
-  },
-  {
-   "id": "아이에게무슨일이있었나강릉어린이집학대사건25일",
-   "title": "\"아이에게 무슨 일이 있었나\"…강릉 어린이집 학대 사건 25일 첫 재판",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ENWVOU0xUeXY5N1pDdTZCLXFuUlNPcEtCS2dJRmxvazVGYnF2eXlERzQyRE9NVHRwZHpIaG1Ed21JTFZDSlBHcmlxVHRVMEJfYmRiNg?oc=5",
-   "source": "뉴스1",
-   "pubDate": "2026-11-24T06:28:46.000Z",
-   "cats": [
-    "care"
-   ],
-   "regions": [],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T06:56:29.000Z"
-  },
-  {
-   "id": "청주서원유치원예비초등학부모유초이음교육실시",
-   "title": "청주 서원유치원, 예비 초등 학부모 유초이음 교육 실시",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYSXpHam56MVJHVUNDS2Joa1hBR0M3X1lGNmc4N1gwUXZQU1NWbVZkMm1zNEtZTy1SNnJvSE5HTmtKNGZJTGQ1MG5vVm03a1V2Mk15d2hYZEdzVkhXRFU3VmtrRG5TcFdjTDBVMFNR?oc=5",
-   "source": "www.gukjenews.com",
-   "pubDate": "2026-11-24T06:25:22.000Z",
-   "cats": [
-    "care"
-   ],
-   "regions": [
-    "충북"
-   ],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T06:56:29.000Z"
-  },
-  {
-   "id": "김귀근경기도의원아동안전지킴이예산대폭감액우려",
-   "title": "김귀근 경기도의원, 아동안전지킴이 예산 대폭 감액 우려",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2ZWpFV1diYlBiUW9qTEpQOVI0S1UxN1hzTFlkYUw5RGZiajBLOUw5ekVHa3F6aGtldjdvb0JlOWpSMU0xVFhBbHI3NmxBaFNCMGhkZWFuZzQ4S1ZBRV9vaWVSZFBNOS0walBRUmJ3?oc=5",
-   "source": "전국매일신문",
-   "pubDate": "2026-11-24T06:25:08.000Z",
-   "cats": [
-    "policy",
-    "health"
-   ],
-   "regions": [
-    "경기"
-   ],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-11-24T06:56:29.000Z"
   }
  ]
 }
