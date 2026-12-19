@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T19:46:05.610Z",
+ "updatedAt": "2026-12-19T22:58:03.130Z",
  "sample": false,
  "categories": [
   {
@@ -45,15 +45,15 @@
  "keywords": [
   {
    "word": "육아휴직",
-   "n": 154
+   "n": 152
   },
   {
    "word": "기탁",
-   "n": 134
+   "n": 135
   },
   {
    "word": "유치원",
-   "n": 94
+   "n": 93
   },
   {
    "word": "아빠",
@@ -61,7 +61,7 @@
   },
   {
    "word": "성금",
-   "n": 69
+   "n": 70
   },
   {
    "word": "안전",
@@ -204,6 +204,22 @@
    "amounts": [],
    "via": "google",
    "addedAt": "2026-12-19T19:46:05.610Z"
+  },
+  {
+   "id": "내아이를위해서육아휴직아빠들크게증가",
+   "title": "“내 아이를 위해서”…‘육아휴직’ 아빠들 크게 증가",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CWmRIaXpqNEdXYlhpZnhPV3N6UERweF9lOHgyMkN6My1WbDgyMklZdjhyUmJuS1VCY2lxQXNOYmZvaEtCZ0hjLWJUdU5VdkVOSEdiZkJOcHY5dVpEZzJwWnZFYjQzQUpuejcxZXRGdw?oc=5",
+   "source": "채널A",
+   "pubDate": "2026-12-19T16:34:56.000Z",
+   "cats": [
+    "work"
+   ],
+   "regions": [],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-12-19T22:58:03.130Z"
   },
   {
    "id": "고구마1개로아이20명을어린이집부실급식또논란",
@@ -1215,6 +1231,22 @@
    "amounts": [],
    "via": "google",
    "addedAt": "2026-12-19T04:58:12.458Z"
+  },
+  {
+   "id": "의창구민간어린이집연합회보육유공자표창및성금기탁",
+   "title": "의창구 민간어린이집연합회 보육유공자 표창 및 성금 기탁",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxb2NNTGlueVVjZzZFb1F3SDhENDUxSzlsRV91MUpXZkhLYm03U2JVUkxuZTdKSTc2c3JxWmh1ZTYwVHRVUXVTaHpjYTRlaUVyOWRTSVZ0TWtFNGNTcHVXRWhEOW1tZXhScmJoWdIBcEFVX3lxTE9lSjJjOTk2VmdxSGVNU1BDNEZTVEwyNGcxMm56dGdQek9YLVZKRWYxMHl0NnlNeENkVWx1WDZyay15TDBDNThjMEhaX0tReU9DZmpjSGtOZmZQQnBrNXJuWEUzeWFuMEI3M0NHd1NWLTk?oc=5",
+   "source": "내외뉴스통신",
+   "pubDate": "2026-12-19T00:02:43.000Z",
+   "cats": [
+    "care"
+   ],
+   "regions": [],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-12-19T22:58:03.130Z"
   },
   {
    "id": "부모야근때아이하원돕는시간제아이돌봄",
@@ -3828,6 +3860,23 @@
    "addedAt": "2026-12-18T09:26:33.483Z"
   },
   {
+   "id": "개금종합사회복지관에이지테크기반건강돌봄플랫폼개",
+   "title": "개금종합사회복지관, ‘에이지테크 기반 건강돌봄 플랫폼’ 개소",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByUDZuNGdPcHl2WlVTbFNkRzRld193RGJrZWxuZWV4aHhNdVM2NGVqSklyZlhVNGxLMUh1clhTckx4b3p0NVZrWnlTdncwb3lfY2g1SmpvcVV4dnp1OFJlLQ?oc=5",
+   "source": "https://www.newsgb.co.kr/",
+   "pubDate": "2026-12-18T06:10:14.000Z",
+   "cats": [
+    "care",
+    "health"
+   ],
+   "regions": [],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-12-19T22:58:03.130Z"
+  },
+  {
    "id": "부산교육청부산시어린이집수업사례12편시상",
    "title": "부산교육청·부산시, 어린이집 수업사례 12편 시상",
    "desc": "",
@@ -4628,6 +4677,24 @@
    "amounts": [],
    "via": "google",
    "addedAt": "2026-12-18T09:26:33.483Z"
+  },
+  {
+   "id": "아이들선물사러갔다가내것까지쿠팡의크리스마스장난",
+   "title": "아이들 선물 사러 갔다가 내 것까지... 쿠팡의 크리스마스 장난감 대전",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9yMHJDYWo4RkxDRm5FQVRNbkpzcjdFZVVDX1JrQ0YwVlNyY1pKSUdyRmJ0T0FqVjNyUDZScmtiVzNQeGxadFJkNFlXb1VoUQ?oc=5",
+   "source": "인사이트",
+   "pubDate": "2026-12-18T04:17:07.000Z",
+   "cats": [
+    "etc"
+   ],
+   "regions": [
+    "대전"
+   ],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-12-19T22:58:03.130Z"
   },
   {
    "id": "오산시국공립어린이집계약",
@@ -7695,6 +7762,24 @@
    "amounts": [],
    "via": "google",
    "addedAt": "2026-12-18T15:56:55.588Z"
+  },
+  {
+   "id": "충남소방어린이불조심포스터공모전우수작선정",
+   "title": "충남소방, 어린이 불조심 포스터 공모전 우수작 선정",
+   "desc": "",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBETXozNFFGMVd1TEJTNm0xRFNJRlBUcUJoUWd3QTJGRkpDelZZclRlaG1YaTU5U2ZZaE5zV19NZG5uTE1oaHg1M0FTZHQyc2ZNcTZacWd6aGtiU1NKT3BpdjRISWM3VnU1bWfSAWxBVV95cUxOUC0wVzFGVnZ6REpBYnVDZ0lpbndsWU1iMFZWQ1V5ZjBsZ0xMOGJ5OXFFb3lqcm00ZUI4cEZ0dE9ELTVDcFd0ZGlKMXZ4NlJjNjhLU1JpWDF5TDBwWURMNHR4WHhIUnBnUHp3Tng?oc=5",
+   "source": "충남문화신문",
+   "pubDate": "2026-12-17T15:17:34.000Z",
+   "cats": [
+    "etc"
+   ],
+   "regions": [
+    "충남"
+   ],
+   "events": [],
+   "amounts": [],
+   "via": "google",
+   "addedAt": "2026-12-19T22:58:03.130Z"
   },
   {
    "id": "식약처희귀질환어린이를위한식사안전관리지침첫마련",
@@ -25719,90 +25804,6 @@
     "etc"
    ],
    "regions": [],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-12-15T01:24:16.824Z"
-  },
-  {
-   "id": "대학학위를가진유치원교사의등급유지기간계산방법",
-   "title": "대학 학위를 가진 유치원 교사의 등급 유지 기간 계산 방법",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPam53MG5FR1hoaVNVMWpadHFqMU1oT3Vpb016em83bHc1cTRiY3pQZ1dISlpidTZtRld3R0ZMdS1MR0JCTk55Zzh2YkpxMjI1Qm5qREthcjdpMlptTUVCQzkxYWlyU0doS0hhbGNxSEs2V3JsdGpSaWc2bHFDaE1PMTBqV3NjWGo3T3RRMFhtQWNFZWZyUzZfQVB0YWJqSENjc2ZWeXo4LVc0emMtLWc?oc=5",
-   "source": "Laodong.vn",
-   "pubDate": "2026-12-15T00:34:11.000Z",
-   "cats": [
-    "care"
-   ],
-   "regions": [],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-12-15T01:24:16.824Z"
-  },
-  {
-   "id": "육아휴직내고이직준비열달간76억꿀꺽한육아냥이",
-   "title": "\"육아휴직 내고 이직 준비\"…열 달간 76억 꿀꺽한 ‘육아냥이’",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BMlVkMUE3OWJ2RTFqXzBKVTFXemI0QVFGeFdCRDFSNDhRc0xNYjRtSFFsYjF1ZDZQSFpzblhSOVllQjFWcXpMN1dpemNjQktxUXVZSQ?oc=5",
-   "source": "JTBC",
-   "pubDate": "2026-12-15T00:33:00.000Z",
-   "cats": [
-    "work"
-   ],
-   "regions": [],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-12-15T01:24:16.824Z"
-  },
-  {
-   "id": "육아휴직신청허용에서고지방식으로",
-   "title": "육아휴직 신청·허용에서 고지 방식으로",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QQlJaTkRuc1QxUncxbl9ZOVQ4NmYyMTRXNENQa3dDMUpaaUJOck9WUHJHTTNVVmZCdG9xR0hZMzNUU0VoajRXV3EzcG5hUnNTcE51UHJ5NjNiUVdObml6TVN3RmROY19D0gFsQVVfeXFMUEZnd1gxdkhVSy1DTG9zdEtPYThCY2dBR1dIMzVqcUE3QUtUU1F3QTRxNzIxenJtM2NmLUpLZFZROHlqTGN2cDFSUW11M09MSkRzSlRRQW1tSjZyblNKOS1xUFpvZHlQYkJvYW9n?oc=5",
-   "source": "아파트관리신문",
-   "pubDate": "2026-12-15T00:30:03.000Z",
-   "cats": [
-    "work"
-   ],
-   "regions": [],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-12-15T01:24:16.824Z"
-  },
-  {
-   "id": "이동업경북도의원부부간육아휴직양도제도입해야",
-   "title": "이동업 경북도의원 “부부간 육아휴직 양도제 도입해야”",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBia2Fza0FldzNhbUV0M2tlM1o1Q3c2SUpKdTdCWm1GMVp2OGkxbDlUTUszaXRnZXBQNnNRNUtlTlVIOERsU1JDRzd4bFZSaU4zUE1ZQTZobWc2N2RDa05PaGRFY3YxN3hyZHRR?oc=5",
-   "source": "CNB뉴스",
-   "pubDate": "2026-12-15T00:29:17.000Z",
-   "cats": [
-    "work"
-   ],
-   "regions": [
-    "경북"
-   ],
-   "events": [],
-   "amounts": [],
-   "via": "google",
-   "addedAt": "2026-12-15T01:24:16.824Z"
-  },
-  {
-   "id": "세종의아이들이만든꿈의무대창작뮤지컬아무래도잘되",
-   "title": "세종의 아이들이 만든 꿈의 무대, 창작 뮤지컬 ‘아무래도 잘되겠어’ 성료",
-   "desc": "",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnTUVhbnc1bFJiYTlUYnNFMTVwRWQ4ZU1telVIVTMxdmNsTWZ0T0VQZ3hoN2E5bkVPWVFPd2NxWldST3ZKVTR2VDdtSndocXFzMTFiMUhHQUk2N3hNU0RJQVI5U0d5RkpUUWEwMw?oc=5",
-   "source": "백제뉴스",
-   "pubDate": "2026-12-15T00:28:06.000Z",
-   "cats": [
-    "etc"
-   ],
-   "regions": [
-    "세종"
-   ],
    "events": [],
    "amounts": [],
    "via": "google",
